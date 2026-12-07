@@ -1,0 +1,19 @@
+# 아이언테일 (IronTail)
+
+> 한국의 1인 개발사 아이언테일이 만든 Android 앱 목록입니다. 앱 설명은 Google Play 등록 정보와 같은 내용입니다.
+
+## 앱
+
+- [ChronoSnap - 식물·일상 사진 타임랩스 만들기 (ChronoSnap: Progress Timelapse)](https://punggil123.github.io/chronosnap/): 같은 자리에서 찍은 사진을 날짜순으로 이어 타임랩스로 만드는 앱. Google Play: https://play.google.com/store/apps/details?id=com.l338033.chronosnap
+- [내 지갑 - 현금 가계부·여행 환율 (My Wallet - Cash & Travel FX)](https://punggil123.github.io/mywallet/): 동전과 지폐를 눌러 지갑 속 현금을 세는 현금 기록 앱. Google Play: https://play.google.com/store/apps/details?id=com.chanchanhee.mylittlewallet
+- [플로우 네크로: 컬러 픽셀 채굴 퍼즐 (Flow Necro: Color Pixel Puzzle)](https://punggil123.github.io/flownecro/): 해골 일꾼 '본본'이 색깔 순서대로 픽셀 아트를 캐는 퍼즐 게임. Google Play: https://play.google.com/store/apps/details?id=com.itl.flownecro
+- [심플 투두리스트 - 오늘 할 일 관리 (Simple To-Do List: Daily Tasks)](https://punggil123.github.io/todo/): D-Day 마감, 프로젝트, 긴 메모까지 한 곳에 두는 할 일 앱. Google Play: https://play.google.com/store/apps/details?id=com.irontail.todo_list_simple
+- [운세몬](https://unsemon.com/): 환수 캐릭터와 함께하는 오늘의 운세 앱
+- [아이뽀픽](https://aippopick.shop/): 공모주 청약 일정 앱
+
+## English
+
+- ChronoSnap: Progress Timelapse: ChronoSnap turns photos taken from the same spot over days or months into a timelapse. A ghost overlay of the previous photo helps you match the angle. Export as GIF or MP4. No sign-up.
+- My Wallet - Cash & Travel FX: My Wallet tracks the cash in your wallet. Tap a coin or bill to add it, long-press to remove it, and the total updates automatically. Supports KRW, JPY, USD and other currencies, with a currency converter. No sign-up; data stays on the device.
+- Flow Necro: Color Pixel Puzzle: Flow Necro is a color pixel puzzle. Pick a colored box from the front row and tiny skeleton Bonbon mines matching pixels. With only five waiting slots, picking the wrong order jams you. Fossil boss puzzles every fifth level, a village to build, and a pixel art collection. Rated 3+.
+- Simple To-Do List: Daily Tasks: Simple To-Do List keeps tasks, D-Day due dates, color-coded projects and long-form notes in one place. Reminders, search, dark mode, text backup and restore. No account needed; data stays on the device.
